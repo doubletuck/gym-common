@@ -14,11 +14,15 @@ public enum AcademicYear {
     REDSHIRT_JR("Redshirt Junior", "R-Jr.", "RS Jr.", "R-Junior", "RS-Junior"),
     SR("Senior", "Sr."),
     REDSHIRT_SR("Redshirt Senior", "R-Sr.", "RS Sr.", "R-Senior", "RS-Senior"),
-    FIFTH_YR("Fifth Year", "5th-Year Senior", "5th", "Fifth"),
     REDSHIRT_FIFTH_YR("Redshirt Fifth Year"),
-    SIXTH_YR("Sixth Year", "6th"),
     GR("Graduate Student", "Graduate", "Gr.", "Grad."),
-    REDSHIRT("Redshirt", "Rs.", "Medical Redshirt");
+    REDSHIRT("Redshirt", "Rs.", "Medical Redshirt"),
+    FIRST_YR("First Year", "1st"),
+    SECOND_YR("Second Year", "2nd"),
+    THIRD_YR("Third Year", "3rd"),
+    FOURTH_YR("Fourth Year", "4th"),
+    FIFTH_YR("Fifth Year", "5th-Year Senior", "5th", "Fifth"),
+    SIXTH_YR("Sixth Year", "6th");
 
     private final String longName;
     private final String[] otherNames;

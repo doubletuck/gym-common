@@ -105,6 +105,34 @@ public class AcademicYearTest {
     }
 
     @Test
+    public void findFirstYear() {
+        assertEquals(AcademicYear.FIRST_YR, AcademicYear.find("FIRST_YR"), "By Name");
+        assertEquals(AcademicYear.FIRST_YR, AcademicYear.find("First Year"), "By Long Name");
+        assertEquals(AcademicYear.FIRST_YR, AcademicYear.find("1st"), "By Other Name - 1st");
+    }
+
+    @Test
+    public void findSecondYear() {
+        assertEquals(AcademicYear.SECOND_YR, AcademicYear.find("SECOND_YR"), "By Name");
+        assertEquals(AcademicYear.SECOND_YR, AcademicYear.find("Second Year"), "By Long Name");
+        assertEquals(AcademicYear.SECOND_YR, AcademicYear.find("2nd"), "By Other Name - 2nd");
+    }
+
+    @Test
+    public void findThirdYear() {
+        assertEquals(AcademicYear.THIRD_YR, AcademicYear.find("THIRD_YR"), "By Name");
+        assertEquals(AcademicYear.THIRD_YR, AcademicYear.find("Third Year"), "By Long Name");
+        assertEquals(AcademicYear.THIRD_YR, AcademicYear.find("3rd"), "By Other Name - 3rd");
+    }
+
+    @Test
+    public void findFourthYear() {
+        assertEquals(AcademicYear.FOURTH_YR, AcademicYear.find("FOURTH_YR"), "By Name");
+        assertEquals(AcademicYear.FOURTH_YR, AcademicYear.find("Fourth Year"), "By Long Name");
+        assertEquals(AcademicYear.FOURTH_YR, AcademicYear.find("4th"), "By Other Name - 4th");
+    }
+
+    @Test
     public void findFifthYear() {
         assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("FIFTH_YR"), "By Name");
         assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("Fifth Year"), "By Long Name");
