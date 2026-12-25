@@ -139,6 +139,7 @@ public class AcademicYearTest {
         assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("5th-Year Senior"), "By Other Name - 5th-Year Senior");
         assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("5th"), "By Other Name - 5th");
         assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("Fifth"), "By Other Name - Fifth");
+        assertEquals(AcademicYear.FIFTH_YR, AcademicYear.find("5th Year"), "By Other Name - 5th Year");
     }
 
     @Test
