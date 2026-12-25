@@ -21,7 +21,7 @@ public enum AcademicYear {
     SECOND_YR("Second Year", "2nd"),
     THIRD_YR("Third Year", "3rd"),
     FOURTH_YR("Fourth Year", "4th"),
-    FIFTH_YR("Fifth Year", "5th-Year Senior", "5th", "Fifth"),
+    FIFTH_YR("Fifth Year", "5th-Year Senior", "5th", "Fifth", "5th Year"),
     SIXTH_YR("Sixth Year", "6th");
 
     private final String longName;
